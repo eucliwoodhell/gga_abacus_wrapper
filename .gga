@@ -1,0 +1,6 @@
+PROVIDER="abacus:route-llm"      # cuando ya lo tengas agregado en GGA
+FILE_PATTERNS="*.rs"
+EXCLUDE_PATTERNS="target/**"
+RULES_FILE="AGENTS.md"
+STRICT_MODE="true"
+TIMEOUT="300"
