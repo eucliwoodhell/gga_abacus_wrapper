@@ -92,4 +92,10 @@ In your `.gga` config:
 
 ````
 
-License
+---
+
+## 📄 License
+
+MIT
+
+---
